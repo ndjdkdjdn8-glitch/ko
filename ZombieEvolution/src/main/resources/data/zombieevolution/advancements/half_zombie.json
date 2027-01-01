@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:mutation_crystal"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.half_zombie"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.half_zombie.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "zombieevolution:first_transformation"
+}

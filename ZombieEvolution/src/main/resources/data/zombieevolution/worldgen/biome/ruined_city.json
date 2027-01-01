@@ -1,0 +1,55 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0.5,
+  "effects": {
+    "sky_color": 6974058,
+    "fog_color": 9076856,
+    "water_color": 4149087,
+    "water_fog_color": 4149087,
+    "grass_color": 6974032,
+    "foliage_color": 6974032,
+    "ambient_sound": "minecraft:ambient.soul_sand_valley.loop"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "zombieevolution:brute",
+        "weight": 25,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "zombieevolution:runner",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "zombieevolution:alpha",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "zombieevolution:ruin"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:patch_dead_bush_2"
+    ],
+    []
+  ]
+}

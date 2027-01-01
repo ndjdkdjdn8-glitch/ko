@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "zombieevolution:infection_needle"
+    },
+    {
+      "item": "zombieevolution:mutation_crystal"
+    },
+    {
+      "item": "minecraft:spider_eye"
+    }
+  ],
+  "result": {
+    "item": "zombieevolution:spitter_needle",
+    "count": 1
+  }
+}

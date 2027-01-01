@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:infection_core"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.first_transformation"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.first_transformation.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "zombieevolution:first_infection"
+}

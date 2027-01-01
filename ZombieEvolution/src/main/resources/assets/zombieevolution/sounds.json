@@ -1,0 +1,110 @@
+{
+  "roar": {
+    "subtitle": "subtitle.zombieevolution.roar",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.roar",
+        "type": "event"
+      }
+    ]
+  },
+  "growl": {
+    "subtitle": "subtitle.zombieevolution.growl",
+    "sounds": [
+      {
+        "name": "minecraft:entity.zombie.ambient",
+        "type": "event"
+      }
+    ]
+  },
+  "alien": {
+    "subtitle": "subtitle.zombieevolution.alien",
+    "sounds": [
+      {
+        "name": "minecraft:entity.enderman.ambient",
+        "type": "event"
+      }
+    ]
+  },
+  "hit": {
+    "subtitle": "subtitle.zombieevolution.hit",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.strong",
+        "type": "event"
+      }
+    ]
+  },
+  "boss_music": {
+    "subtitle": "subtitle.zombieevolution.boss_music",
+    "sounds": [
+      {
+        "name": "minecraft:music.dragon",
+        "type": "event"
+      }
+    ]
+  },
+  "transform": {
+    "subtitle": "subtitle.zombieevolution.transform",
+    "sounds": [
+      {
+        "name": "minecraft:entity.zombie_villager.converted",
+        "type": "event"
+      }
+    ]
+  },
+  "combo": {
+    "subtitle": "subtitle.zombieevolution.combo",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.crit",
+        "type": "event"
+      }
+    ]
+  },
+  "parry": {
+    "subtitle": "subtitle.zombieevolution.parry",
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.return",
+        "type": "event"
+      }
+    ]
+  },
+  "block": {
+    "subtitle": "subtitle.zombieevolution.block",
+    "sounds": [
+      {
+        "name": "minecraft:item.shield.block",
+        "type": "event"
+      }
+    ]
+  },
+  "boss_phase": {
+    "subtitle": "subtitle.zombieevolution.boss_phase",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ender_dragon.growl",
+        "type": "event"
+      }
+    ]
+  },
+  "levelup": {
+    "subtitle": "subtitle.zombieevolution.levelup",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.levelup",
+        "type": "event"
+      }
+    ]
+  },
+  "acid": {
+    "subtitle": "subtitle.zombieevolution.acid",
+    "sounds": [
+      {
+        "name": "minecraft:entity.llama.spit",
+        "type": "event"
+      }
+    ]
+  }
+}

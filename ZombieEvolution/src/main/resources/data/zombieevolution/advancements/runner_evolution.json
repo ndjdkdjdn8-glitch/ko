@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:runner_needle"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.runner_evolution"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.runner_evolution.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "zombieevolution:full_zombie"
+}

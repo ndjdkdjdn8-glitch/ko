@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:cure"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.full_zombie"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.full_zombie.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "zombieevolution:half_zombie"
+}

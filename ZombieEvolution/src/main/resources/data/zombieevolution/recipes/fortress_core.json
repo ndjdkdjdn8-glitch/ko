@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "zombieevolution:alpha_essence"
+    },
+    {
+      "item": "zombieevolution:alpha_essence"
+    },
+    {
+      "item": "zombieevolution:mutation_crystal"
+    },
+    {
+      "item": "minecraft:crying_obsidian"
+    }
+  ],
+  "result": {
+    "item": "zombieevolution:fortress_core",
+    "count": 1
+  }
+}

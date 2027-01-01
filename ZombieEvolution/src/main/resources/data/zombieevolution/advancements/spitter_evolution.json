@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:spitter_needle"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.spitter_evolution"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.spitter_evolution.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "zombieevolution:full_zombie"
+}

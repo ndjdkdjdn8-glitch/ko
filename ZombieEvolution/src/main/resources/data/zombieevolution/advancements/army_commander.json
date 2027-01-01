@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:alpha_essence"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.army_commander"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.army_commander.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "zombieevolution:alpha_evolution"
+}

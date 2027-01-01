@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:fortress_core"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.zombie_king"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.zombie_king.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 200
+  },
+  "parent": "zombieevolution:army_commander"
+}

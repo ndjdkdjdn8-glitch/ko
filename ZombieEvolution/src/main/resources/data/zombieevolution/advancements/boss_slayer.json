@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:butcher_spawn_egg"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.boss_slayer"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.boss_slayer.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 100
+  },
+  "parent": "zombieevolution:first_infection"
+}
