@@ -1,0 +1,47 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0.5,
+  "effects": {
+    "sky_color": 2101296,
+    "fog_color": 3151936,
+    "water_color": 4202592,
+    "water_fog_color": 4202592,
+    "grass_color": 5259360,
+    "foliage_color": 5259360,
+    "ambient_sound": "minecraft:ambient.soul_sand_valley.loop"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "zombieevolution:brute",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "zombieevolution:spitter",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:glow_lichen"
+    ],
+    []
+  ]
+}

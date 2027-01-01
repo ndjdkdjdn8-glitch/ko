@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:alpha_needle"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.alpha_evolution"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.alpha_evolution.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "zombieevolution:full_zombie"
+}

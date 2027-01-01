@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "zombieevolution:mutation_crystal"
+    },
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "zombieevolution:infection_core"
+    }
+  ],
+  "result": {
+    "item": "zombieevolution:butcher_spawn_egg",
+    "count": 1
+  }
+}

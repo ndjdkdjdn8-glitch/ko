@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:infection_needle"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.first_infection"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.first_infection.desc"
+    },
+    "background": "minecraft:textures/block/blackstone.png"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  }
+}

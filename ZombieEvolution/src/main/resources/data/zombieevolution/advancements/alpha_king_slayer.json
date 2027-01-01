@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "zombieevolution:alpha_king_spawn_egg"
+    },
+    "title": {
+      "translate": "adv.zombieevolution.alpha_king_slayer"
+    },
+    "description": {
+      "translate": "adv.zombieevolution.alpha_king_slayer.desc"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 500
+  },
+  "parent": "zombieevolution:boss_slayer"
+}
